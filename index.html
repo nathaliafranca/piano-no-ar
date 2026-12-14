@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Piano no Ar 🎹</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="tela"></canvas>
+
+<header id="barra" hidden>
+  <button id="voltar">← menu</button>
+  <div id="titulo"></div>
+  <div id="opcoes"></div>
+</header>
+
+<section id="menu" class="painel" hidden>
+  <h1>Piano <em>no Ar</em></h1>
+  <p class="sub">aprenda a posição dos dedos tocando no ar 🎹</p>
+  <div class="cards"></div>
+  <div class="rodape">
+    <button class="sec" id="btnCalibrar">🎯 calibrar as mãos</button>
+    <label>sensibilidade <select id="sens"><option value="facil">alta</option><option value="normal">normal</option><option value="dificil">baixa</option></select></label>
+  </div>
+  <p class="priv">🔒 a câmera é processada só neste aparelho · seu progresso fica salvo só neste navegador</p>
+</section>
+<section id="lista" class="painel" hidden></section>
+<section id="calib" class="painel lateral" hidden></section>
+<section id="resultado" class="painel" hidden></section>
+
+<div id="inicio">
+  <div>
+    <div class="icone">🎹</div>
+    <h1>Piano <em>no Ar</em></h1>
+    <p class="sub">cada dedo é uma tecla: dobre o dedo e toque</p>
+    <button>começar</button>
+    <p class="msg">vamos usar a câmera · 🔒 tudo é processado só neste aparelho</p>
+  </div>
+</div>
+
+<script type="module" src="js/app.js"></script>
+</body>
+</html>
